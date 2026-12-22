@@ -1,24 +1,23 @@
 {
   "versao": {
     "formato": 1,
-    "versao": "0.9.5",
-    "instalador": "https://github.com/KevinCarminati/fixos-releases/releases/download/v0.9.5/FixOS-0.9.5-Setup.exe",
-    "sha256": "f8e9a0a5e93759947bafb0ff268a8f48fabaac1a40b2ac7eb4f1f54d7b0571ca",
-    "tamanho": 354672023,
+    "versao": "0.9.6",
+    "instalador": "https://github.com/KevinCarminati/fixos-releases/releases/download/v0.9.6/FixOS-0.9.6-Setup.exe",
+    "sha256": "b8ae284c5452209ceac4dcbc909bfb4afbf9a35affc42923fbad9622ebbee0d4",
+    "tamanho": 354655302,
     "novidades": [
-      "Janela nova do FixOS, mais estável nos computadores antigos.",
-      "Pagamento em várias formas de uma vez, por exemplo parte no Pix e parte no cartão.",
-      "Comprovante de devolução em PDF para o aparelho devolvido sem conserto, recusado ou cancelado.",
-      "Fotos de comprovante na OS: o orçamento assinado ou o print do WhatsApp no aceite, e o comprovante assinado na entrega e na devolução.",
-      "Versão do aparelho, por exemplo PS5 CFI-1215A, com as versões já usadas como sugestão.",
-      "Retorno em garantia sem conserto: devolver o valor pago ou cancelar a cobrança da OS original.",
-      "Orçamento mais claro: a conta das partes embaixo do total, e o serviço ligado à peça entra sozinho.",
-      "Folha A4 de etiquetas reaproveitada: o FixOS lembra a próxima posição livre.",
+      "Faturamento mais completo: o que foi faturado nas entregas e o que entrou no caixa, separados.",
+      "Peças retiradas do aparelho: ao marcar as peças tiradas de volta, o custo delas volta para o lucro.",
+      "Orçamento mais claro: o cobrado do cliente e o custo da loja separados, com os totais calculados.",
+      "Retorno em garantia com a entrada do aparelho, como na Nova OS.",
+      "Busca de clientes também com o DDD, por exemplo Maria 27 9999.",
+      "Telas e janelas revisadas, mais limpas e fáceis de ler.",
+      "Correção do download da atualização em alguns computadores.",
       "Várias correções e melhorias."
     ],
     "canceladas": [],
-    "publicado_em": "2026-12-12T01:17:56Z",
+    "publicado_em": "2026-12-22T15:37:19Z",
     "chave": "upd-2026-1"
   },
-  "assinatura": "7T4YGObkv7gUCNr9OtHq3gP+7eKEUi3AoYlOYR2nrRAFIvwC6eMv3fhwPpxiS76+hAirAOVMNwC22NXqz+IfAg=="
+  "assinatura": "XIPlzM9CB3pUN2MAxOdumnNOshd9mkGdEwkUrVmCW1oX7KI0UnZKC+C06xG6i7QUnIX6+YSMeH09AP8cc6szBg=="
 }
