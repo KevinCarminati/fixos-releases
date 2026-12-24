@@ -14,12 +14,13 @@
       "Correção da atualização: em alguns computadores o download falhava, e a instalação podia se desfazer sozinha.",
       "Várias correções e melhorias."
     ],
-    "publicado_em": "2026-12-24T00:22:34Z",
+    "publicado_em": "2026-12-24T00:24:19Z",
     "chave": "upd-2026-1",
     "formato": 1,
     "canceladas": [
-      "L-0001"
+      "L-0001",
+      "L-0002"
     ]
   },
-  "assinatura": "7pfpWZR03QstDGswf38M37SoQdUFb3dDhH2fph78OZp7xw7hyEoNErAUiY9Nlv6kZ50B2Y7iIVkMs/iFchGaAg=="
+  "assinatura": "2J4TXSDHbzD7BOQhKGhg7A1h3YvGgh7rIL+JICzFqZfyeU0fobv6WVWjr9sDn1fEhsmlstjDnamQg/GpaZn8Bw=="
 }
