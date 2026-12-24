@@ -1,6 +1,5 @@
 {
   "versao": {
-    "formato": 1,
     "versao": "0.9.7",
     "instalador": "https://github.com/KevinCarminati/fixos-releases/releases/download/v0.9.7/FixOS-0.9.7-Setup.exe",
     "sha256": "e4b80d28241b5651baf4ce04687f3a38e50d35343da543c2d3d29c74c391be2a",
@@ -15,9 +14,12 @@
       "Correção da atualização: em alguns computadores o download falhava, e a instalação podia se desfazer sozinha.",
       "Várias correções e melhorias."
     ],
-    "canceladas": [],
-    "publicado_em": "2026-12-22T21:12:44Z",
-    "chave": "upd-2026-1"
+    "publicado_em": "2026-12-24T00:22:34Z",
+    "chave": "upd-2026-1",
+    "formato": 1,
+    "canceladas": [
+      "L-0001"
+    ]
   },
-  "assinatura": "IJFzFT+K0F0taWAsHebOimCRjQytSH9a/HVT0zkUzG3AhfzGxTENaQv0G/Osry5COu/XoXQGCL2dF/nM+UtXAQ=="
+  "assinatura": "7pfpWZR03QstDGswf38M37SoQdUFb3dDhH2fph78OZp7xw7hyEoNErAUiY9Nlv6kZ50B2Y7iIVkMs/iFchGaAg=="
 }
